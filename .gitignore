@@ -1,0 +1,38 @@
+# IntelliJ / JetBrains
+.idea/
+*.iml
+
+# Java / Maven / Spring Boot
+target/
+out/
+build/
+
+# Node / frontend
+node_modules/
+dist/
+.next/
+.nuxt/
+coverage/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated files
+*.class
+
+# VS Code
+.vscode/
+
+# Temp editor files
+*.swp
+*.swo
